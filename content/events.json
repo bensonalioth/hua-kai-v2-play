@@ -1,0 +1,40 @@
+{
+  "_說明": "事件只做流程，內容全部是佔位（主理人之後補）。入口卡那一句與兩個選項，暫用 assets/dev/ui_interference 預覽圖上的字。",
+  "rats": {
+    "room": "R7", "built": true, "interference": "rats",
+    "host": { "name": "黑老大", "icon": "boss" },
+    "intro": [
+      { "who": "assume_breach", "text": "（佔位）資安幫說明鼠患的來龍去脈。" },
+      { "who": "boss", "text": "（佔位）黑老大的委託。" }
+    ],
+    "offer": { "who": "boss", "text": "旅行者，抓老鼠有賞，接嗎？（佔位）", "accept": "好，我接下這份委託。", "ignore": "我先去別的地方逛逛。" },
+    "ignoreReply": { "who": "assume_breach", "text": "（佔位）好吧，想好再回來。" },
+    "returnLine": { "who": "boss", "text": "（佔位）你回來了。委託還在。" },
+    "segments": [
+      { "id": "seg1", "lines": [{ "who": "boss", "text": "（佔位）事件內容第一段。" }, { "who": "boss", "text": "（佔位）這裡之後放互動與 QTE。" }] },
+      { "id": "decision", "choice": { "who": "boss", "prompt": "（佔位）重要決策：你想留下什麼作法？", "options": ["（佔位）作法一", "（佔位）作法二", "（佔位）作法三"] } },
+      { "id": "reveal", "type": "bossReveal" },
+      { "id": "after", "lines": [{ "who": "boss", "text": "（佔位）黑老大揭曉後的話。" }] }
+    ],
+    "done": { "who": "assume_breach", "text": "（佔位）事件完成，地下街恢復原樣。" }
+  },
+  "mushroom": {
+    "room": "R8", "built": true, "interference": "mushroom",
+    "host": { "name": "偏誤團", "icon": "axe_suspect" },
+    "intro": [
+      { "who": "axe_suspect", "text": "（佔位）偏誤團說明暗巷長滿菇的事。" },
+      { "who": "donkey", "text": "（佔位）偏誤團的請託。" }
+    ],
+    "offer": { "who": "axe_suspect", "text": "旅行者，幫我們做一本指南吧？（佔位）", "accept": "好，我們一起做指南。", "ignore": "我先去別的地方逛逛。" },
+    "ignoreReply": { "who": "donkey", "text": "（佔位）……那，等你想好再來。" },
+    "returnLine": { "who": "axe_suspect", "text": "（佔位）你回來了。鍋還熱著。" },
+    "segments": [
+      { "id": "seg1", "lines": [{ "who": "axe_suspect", "text": "（佔位）事件內容第一段。" }, { "who": "lamp_seeker", "text": "（佔位）這裡之後放試吃、中毒與解藥。" }] },
+      { "id": "decision", "choice": { "who": "axe_suspect", "prompt": "（佔位）重要決策：指南上要寫什麼？", "options": ["（佔位）寫法一", "（佔位）寫法二", "（佔位）寫法三"] } },
+      { "id": "after", "lines": [{ "who": "donkey", "text": "（佔位）事件結尾。" }] }
+    ],
+    "done": { "who": "axe_suspect", "text": "（佔位）事件完成，暗巷恢復原樣。" }
+  },
+  "wave": { "room": "R1", "built": false },
+  "altar": { "room": "R4", "built": false }
+}

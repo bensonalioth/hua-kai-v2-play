@@ -1,0 +1,12 @@
+{
+  "_說明": "所有門檻與時間都在這裡調。秒數單位是秒，ms 是毫秒。",
+  "swipe": { "threshold_ratio": 0.28, "max_rotate_deg": 8, "fly_ms": 260, "snap_ms": 180, "max_angle_off_deg": 50 },
+  "typing": { "ferry_cps": 8, "ferry_delay_s": 0.65, "room_cps": 12, "duel_cps": 16, "slow_cps": 8 },
+  "flip_s": 0.3,
+  "shimmer": { "firstDelay": [2.5, 4], "gap": [8, 14], "lap": 2.0, "fade": 0.35, "tailRatio": 0.22 },
+  "event": { "min_room_duels": 1, "min_pieces": 1, "max_pieces": 3, "fallback_at_pieces": 3, "order": ["rats", "mushroom", "wave", "altar"] },
+  "interfere": { "flips_per_level": 3, "max_level": 3 },
+  "day": { "pieces": 4, "events": 2, "force_after_duels": 0 },
+  "boss_reveal": { "frames": 250, "frame_ms": 50 },
+  "duel": { "rounds": 2 }
+}

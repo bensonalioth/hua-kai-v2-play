@@ -1,0 +1,827 @@
+{
+ "intro": {
+  "R0": {
+   "name": "花市",
+   "lines": [
+    {
+     "who": "florist",
+     "text": "旅行者，歡迎上橋！",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "咦，船夫呢？……又不見了。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "這裡是花市，在兩國中間。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "往上是想想國，往下是做事國。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "大家都愛花，也很好奇你。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "身上亮亮的，就是在等你。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "florist",
+     "text": "我呀，就在這裡賣花。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R0N": {
+   "name": "渡口（夜晚，第一次）",
+   "lines": [
+    {
+     "who": "ferryman",
+     "paper": false,
+     "text": "旅行者，天黑了。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ferryman",
+     "paper": false,
+     "text": "花攤收了，這裡是渡口。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ferryman",
+     "paper": false,
+     "text": "今天的花片，都壓好了。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ferryman",
+     "paper": false,
+     "text": "明天，船還在這。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R1": {
+   "name": "賢者會（濠梁亭）",
+   "lines": [
+    {
+     "who": "mead",
+     "paper": false,
+     "text": "旅行者，這裡是濠梁亭。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "simon",
+     "paper": false,
+     "text": "我們是賢者會，在開會。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "benjamin",
+     "paper": false,
+     "text": "開了很久，還沒開完。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "miller",
+     "paper": false,
+     "text": "今天的議題，我忘了。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "zhuangzi",
+     "paper": false,
+     "text": "我是會長，雖然不想當。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "zhuangzi",
+     "paper": false,
+     "text": "旅行者，坐吧，看看魚。",
+     "star": false,
+     "note": ""
+    }
+   ]
+  },
+  "R2": {
+   "name": "湖",
+   "lines": [
+    {
+     "who": "ship_of_theseus",
+     "paper": false,
+     "text": "旅行者，這裡是想想國的湖。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ship_of_theseus",
+     "paper": false,
+     "text": "我是換了又換的船。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ship_of_theseus",
+     "paper": false,
+     "text": "漏一塊，就換一塊。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "whale_fish",
+     "paper": false,
+     "text": "我是一隻鯨魚一隻魚。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "whale_fish",
+     "paper": false,
+     "text": "……也可以說，我們都是魚。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "whale_fish",
+     "paper": false,
+     "text": "旅行者，我們在這裡游、在這裡吵。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R3": {
+   "name": "金宮台階",
+   "lines": [
+    {
+     "who": "midas",
+     "paper": false,
+     "text": "旅行者，這是我的金宮台階。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "midas",
+     "paper": false,
+     "text": "我碰過的，都變成了金子。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "happy_helmet",
+     "paper": false,
+     "text": "我是戴上就快樂的頭盔！",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "happy_helmet",
+     "paper": false,
+     "text": "戴上我，什麼都很美好。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "beetle",
+     "paper": false,
+     "text": "我是人人都有的甲蟲。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "beetle",
+     "paper": false,
+     "text": "旅行者，盒裡的我只有我看得見。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R4": {
+   "name": "殿堂",
+   "lines": [
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "旅行者，這裡是殿堂。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "我們是想不通社。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "chinese_room",
+     "paper": true,
+     "text": "每週想一件想不通的事。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "我是還沒抽籤的幕。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "chinese_room",
+     "paper": true,
+     "text": "我是中文房間，只用紙條說話。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "旅行者，你也有想不通的事嗎？",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R5": {
+   "name": "碼頭",
+   "lines": [
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "旅行者，這裡是做事國的碼頭！",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "我是鬼打牆的船。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "繞一圈，就有十分。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "終點？那裡沒有分數啊。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R6": {
+   "name": "霓虹補習班",
+   "lines": [
+    {
+     "who": "todo_list",
+     "paper": false,
+     "text": "旅行者，這裡是霓虹補習班。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "xiaoming",
+     "paper": false,
+     "text": "我是先寫答案的小明，在寫作業。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "perfect_score",
+     "paper": false,
+     "text": "我是一百分考卷，貼在牆上。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "streamer_q",
+     "paper": false,
+     "text": "我是實況主 Q，聊天室嗨！",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "todo_list",
+     "paper": false,
+     "text": "我是越來越長的待辦清單……",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "todo_list",
+     "paper": false,
+     "text": "旅行者，這裡每個人都很忙。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R7": {
+   "name": "地下街",
+   "lines": [
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "旅行者，這裡是地下街。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "我們是資安幫，照顧這一帶。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "sandbox",
+     "paper": false,
+     "text": "我是沙盒，封得好好的。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "red_blue_flags",
+     "paper": false,
+     "text": "我是紅藍旗。……我也是。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "我是預設已被入侵。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "旅行者，最近老鼠很多，小心。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R8": {
+   "name": "暗巷",
+   "lines": [
+    {
+     "who": "axe_suspect",
+     "paper": false,
+     "text": "……誰？旅行者？",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "donkey",
+     "paper": false,
+     "text": "這裡是暗巷，照不到太陽。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "lamp_seeker",
+     "paper": false,
+     "text": "所以我都待在路燈下。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "axe_suspect",
+     "paper": false,
+     "text": "我們是偏誤團。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "donkey",
+     "paper": false,
+     "text": "我們……至少知道自己會看錯。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "axe_suspect",
+     "paper": false,
+     "text": "旅行者，你也一樣會看錯啦。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R9": {
+   "name": "雲頂區",
+   "lines": [
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "旅行者，這裡是雲頂區。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "做事國的決定，都從這裡出去。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "tower",
+     "paper": false,
+     "text": "我是越蓋越歪的大廈，天天加蓋。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "curtain",
+     "paper": false,
+     "text": "我是幕後黑幕。喀。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "我是黑盒子。……原因，無法說明。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "旅行者，有問題請排隊。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  }
+ },
+ "chat": {
+  "R1": {
+   "name": "賢者會（濠梁亭）",
+   "lines": [
+    {
+     "who": "miller",
+     "paper": false,
+     "text": "……第八顆呢？",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "simon",
+     "paper": false,
+     "text": "米勒，你又分心了。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "benjamin",
+     "paper": false,
+     "text": "西蒙，這封信我想再讀一次。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "mead",
+     "paper": false,
+     "text": "莊子，這回換孩子教我們？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "zhuangzi",
+     "paper": false,
+     "text": "等那條魚游過去吧。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "zhuangzi",
+     "paper": false,
+     "text": "旅行者，坐吧，我剛好坐這。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R2": {
+   "name": "湖",
+   "lines": [
+    {
+     "who": "ship_of_theseus",
+     "paper": false,
+     "text": "叩、叩。這一塊也得換了。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "whale_fish",
+     "paper": false,
+     "text": "換了又換的船，你還是你嗎？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "whale_fish",
+     "paper": false,
+     "text": "……問得好。那，理由呢？",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "ship_of_theseus",
+     "paper": false,
+     "text": "旅行者，你也幫我想想？",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R3": {
+   "name": "金宮台階",
+   "lines": [
+    {
+     "who": "midas",
+     "paper": false,
+     "text": "……不能碰，不能碰。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "happy_helmet",
+     "paper": false,
+     "text": "碰不得的國王，戴上我就好。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "beetle",
+     "paper": false,
+     "text": "戴上就快樂的頭盔，你看得見我嗎？",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "happy_helmet",
+     "paper": false,
+     "text": "我可以讓你覺得看見了。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "beetle",
+     "paper": false,
+     "text": "旅行者，你覺得那算看見嗎？",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R4": {
+   "name": "殿堂",
+   "lines": [
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "先別說你是誰。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "chinese_room",
+     "paper": true,
+     "text": "還沒抽籤的幕，該翻哪一頁？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "翻『公平』那一頁。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "chinese_room",
+     "paper": true,
+     "text": "規則書上沒有那一頁。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "veil",
+     "paper": false,
+     "text": "旅行者，你也先別說，坐一下。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R5": {
+   "name": "碼頭",
+   "lines": [
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "十分！十分！十分！",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "再繞一圈，又有十分了。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "looping_boat",
+     "paper": false,
+     "text": "旅行者，要去終點？我再一圈。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R6": {
+   "name": "霓虹補習班",
+   "lines": [
+    {
+     "who": "todo_list",
+     "paper": false,
+     "text": "還有、還有、還有……",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "xiaoming",
+     "paper": false,
+     "text": "實況主 Q，先給我答案嘛？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "streamer_q",
+     "paper": false,
+     "text": "聊天室，你們會怎麼寫？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "perfect_score",
+     "paper": false,
+     "text": "先寫答案的小明，想看我背面嗎？",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "todo_list",
+     "paper": false,
+     "text": "旅行者，新增一項：認識你。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R7": {
+   "name": "地下街",
+   "lines": [
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "……停。誰動了凳子上的信？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "sandbox",
+     "paper": false,
+     "text": "不是我，我是封起來的。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "red_blue_flags",
+     "paper": false,
+     "text": "沙盒，那你裡面的蟲哪來的？",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "red_blue_flags",
+     "paper": false,
+     "text": "……喂，別轉移話題。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "assume_breach",
+     "paper": false,
+     "text": "旅行者，你不會也有份吧？",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R8": {
+   "name": "暗巷",
+   "lines": [
+    {
+     "who": "lamp_seeker",
+     "paper": false,
+     "text": "這裡亮，看得比較清楚。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "axe_suspect",
+     "paper": false,
+     "text": "選不了草的驢，你看他多可疑。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "donkey",
+     "paper": false,
+     "text": "兩邊的草，看起來都一樣。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "axe_suspect",
+     "paper": false,
+     "text": "旅行者，斧頭是不是他拿的？",
+     "star": true,
+     "note": ""
+    }
+   ]
+  },
+  "R9": {
+   "name": "雲頂區",
+   "lines": [
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "越蓋越歪的大廈，報告九十分。",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "curtain",
+     "paper": false,
+     "text": "喀。我只轉了一下旋鈕。",
+     "star": false,
+     "note": ""
+    },
+    {
+     "who": "tower",
+     "paper": false,
+     "text": "黑盒子，昨天明明是六十！",
+     "star": true,
+     "note": ""
+    },
+    {
+     "who": "black_box",
+     "paper": false,
+     "text": "旅行者，……原因，無法說明。",
+     "star": true,
+     "note": ""
+    }
+   ]
+  }
+ }
+}

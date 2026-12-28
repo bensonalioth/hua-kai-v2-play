@@ -1,0 +1,280 @@
+{
+ "ferry": [
+  {
+   "slide": 1,
+   "scene": "霧裡，船剛動",
+   "bubbles": [
+    {
+     "text": "……醒了啊。",
+     "style": "A"
+    },
+    {
+     "text": "睡得還好嗎，旅行者？",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 2,
+   "scene": "船身晃一下",
+   "bubbles": [
+    {
+     "text": "欸，別回頭。",
+     "style": "A"
+    },
+    {
+     "text": "這船老了，人一轉身，它就跟著晃。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 3,
+   "scene": "",
+   "bubbles": [
+    {
+     "text": "你就坐著，看前面就好。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 4,
+   "scene": "霧散，兩岸出現",
+   "bubbles": [
+    {
+     "text": "看到了嗎？左邊那岸是想想國，",
+     "style": "A"
+    },
+    {
+     "text": "右邊是做事國。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 5,
+   "scene": "",
+   "bubbles": [
+    {
+     "text": "想想國的人整天在想，做事國的人整天在做。",
+     "style": "A"
+    },
+    {
+     "text": "這邊嫌那邊不動手，那邊嫌這邊想太多。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 6,
+   "scene": "岸上有人往河上看",
+   "bubbles": [
+    {
+     "text": "不過這陣子，兩邊都常往河上看。",
+     "style": "A"
+    },
+    {
+     "text": "我載過去的人，他們都搶著要聊。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 7,
+   "scene": "",
+   "bubbles": [
+    {
+     "text": "他們說，自己人的話，聽來聽去都差不多了。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 8,
+   "scene": "水面漂過幾片花瓣",
+   "bubbles": [
+    {
+     "text": "你肯陪他們聊聊，他們會送你一片花。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 9,
+   "scene": "",
+   "bubbles": [
+    {
+     "text": "收好。",
+     "style": "A"
+    },
+    {
+     "text": "別問我那是做什麼用的，我只管划船。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 10,
+   "scene": "船尾兩隻老鼠探頭（封面那兩隻）",
+   "bubbles": [
+    {
+     "text": "……嗯？那兩隻啊。",
+     "style": "A"
+    },
+    {
+     "text": "我上船的時候就在了。搭便船的，別理牠們。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 11,
+   "scene": "",
+   "bubbles": [
+    {
+     "text": "我？我就是個划船的。",
+     "style": "A"
+    },
+    {
+     "text": "誰付得起，我就載誰。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 12,
+   "scene": "遠方出現橋與花攤",
+   "bubbles": [
+    {
+     "text": "前面那座橋，就是花市。",
+     "style": "A"
+    },
+    {
+     "text": "天一亮，就會熱鬧起來。",
+     "style": "A"
+    }
+   ]
+  },
+  {
+   "slide": 13,
+   "scene": "船靠岸",
+   "bubbles": [
+    {
+     "text": "到了。",
+     "style": "A"
+    },
+    {
+     "text": "……旅行者，有人在等你。",
+     "style": "B"
+    }
+   ]
+  }
+ ],
+ "florist": {
+  "firstVisit": [
+   {
+    "who": "florist",
+    "text": "旅行者，歡迎上橋！",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "咦，船夫呢？……又不見了。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "這裡是花市，在兩國中間。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "往上是想想國，往下是做事國。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "大家都愛花，也很好奇你。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "身上亮亮的，就是在等你。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "我呀，就在這裡賣花。",
+    "star": true,
+    "note": ""
+   }
+  ],
+  "daily": [
+   {
+    "day": "第 1 天",
+    "text": "旅行者，今天的花很香喔。"
+   },
+   {
+    "day": "第 2 天",
+    "text": "最近啊，有人在賣一按就有的花。"
+   },
+   {
+    "day": "第 3 天",
+    "text": "那種花……也挺好看的啦。"
+   },
+   {
+    "day": "第 4 天",
+    "text": "客人少了點。沒事，沒事。"
+   },
+   {
+    "day": "第 5 天以後",
+    "text": "旅行者，你還記得真花的味道嗎？"
+   }
+  ],
+  "afterEvent": {
+   "rats": "老鼠又咬了我一盆。",
+   "mushroom": "花盆裡長菇了，好奇怪。",
+   "wave": "真花好貴……紙花倒是到處都是。",
+   "altar": "最近，大家都把花送去殿堂了。"
+  },
+  "night": [
+   {
+    "who": "florist",
+    "text": "旅行者，天黑了。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "花攤收了，橋這邊變成渡口。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "今天的花片，都壓好了。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "船夫？他不會來的，別等。",
+    "star": false,
+    "note": ""
+   },
+   {
+    "who": "florist",
+    "text": "明天，再上橋來吧。",
+    "star": true,
+    "note": ""
+   }
+  ]
+ }
+}
