@@ -1,12 +1,94 @@
 {
-  "_說明": "所有門檻與時間都在這裡調。秒數單位是秒，ms 是毫秒。",
-  "swipe": { "threshold_ratio": 0.28, "max_rotate_deg": 8, "fly_ms": 260, "snap_ms": 180, "max_angle_off_deg": 50 },
-  "typing": { "ferry_cps": 8, "ferry_delay_s": 0.65, "room_cps": 12, "duel_cps": 16, "slow_cps": 8 },
-  "flip_s": 0.3,
-  "shimmer": { "firstDelay": [2.5, 4], "gap": [8, 14], "lap": 2.0, "fade": 0.35, "tailRatio": 0.22 },
-  "event": { "min_room_duels": 1, "min_pieces": 1, "max_pieces": 3, "fallback_at_pieces": 3, "order": ["rats", "mushroom", "wave", "altar"] },
-  "interfere": { "flips_per_level": 3, "max_level": 3 },
-  "day": { "pieces": 4, "events": 2, "force_after_duels": 0 },
-  "boss_reveal": { "frames": 250, "frame_ms": 50 },
-  "duel": { "rounds": 2 }
+ "_說明": "所有門檻與時間都在這裡調。秒數單位是秒，ms 是毫秒。",
+ "swipe": {
+  "threshold_ratio": 0.28,
+  "max_rotate_deg": 8,
+  "fly_ms": 260,
+  "snap_ms": 180,
+  "max_angle_off_deg": 50
+ },
+ "typing": {
+  "ferry_cps": 8,
+  "ferry_delay_s": 0.65,
+  "room_cps": 12,
+  "duel_cps": 16,
+  "slow_cps": 8
+ },
+ "flip_s": 0.3,
+ "shimmer": {
+  "firstDelay": [
+   2.5,
+   4
+  ],
+  "gap": [
+   8,
+   14
+  ],
+  "lap": 2,
+  "fade": 0.35,
+  "tailRatio": 0.22
+ },
+ "event": {
+  "min_room_duels": 1,
+  "min_pieces": 1,
+  "max_pieces": 3,
+  "fallback_at_pieces": 3,
+  "order": [
+   "rats",
+   "mushroom",
+   "wave",
+   "altar"
+  ]
+ },
+ "interfere": {
+  "flips_per_level": 3,
+  "max_level": 3
+ },
+ "day": {
+  "pieces": 4,
+  "events": 2,
+  "force_after_duels": 0
+ },
+ "boss_reveal": {
+  "frames": 250,
+  "frame_ms": 50
+ },
+ "duel": {
+  "rounds": 2
+ },
+ "hub": {
+  "_說明": "主操作介面的卡片切換與提示，數值照 hub 原型（reference/hub_prototype/index.html 的 around()、tile()、paint()、settle()、onpointermove／onpointerup）。位置是畫面寬高的比例。",
+  "card_y": 0.508,
+  "size_room": 0.855,
+  "size_hub": 0.81,
+  "side_room": {
+   "x": 0.742,
+   "y": 0.082,
+   "size": 0.766,
+   "angle": 0.105
+  },
+  "side_hub": {
+   "x": 0.646,
+   "y": 0.242,
+   "size": 0.56,
+   "angle": 0.072
+  },
+  "off": {
+   "x": 0.86,
+   "size": 0.7
+  },
+  "slide_out": 0.48,
+  "corner_r": 10,
+  "dead_px": 9,
+  "vert_ratio": 1.45,
+  "vert_travel": 0.43,
+  "threshold": 0.225,
+  "flick_min": 0.085,
+  "flick_speed": 0.52,
+  "go_ms": 315,
+  "go_tap_ms": 445,
+  "back_ms": 230,
+  "side_dim": "#211d3290",
+  "bg": "#211e2c"
+ }
 }
