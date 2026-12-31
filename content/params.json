@@ -143,7 +143,12 @@
    "R7": { "entry": "R7_rats_entry" },
    "R0": { "card": "R0_rats" }
   },
-  "mushroom": {},
+  "mushroom": {
+  "R8": {
+   "entry": "R8_mushroom_entry",
+   "card": "R8_mushroom_entry"
+  }
+ },
   "wave": {
    "R1": { "entry": "R1_wave_entry", "card": "R1_wave" },
    "R3": { "card": "R3_wave" },
