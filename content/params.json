@@ -154,11 +154,13 @@
  },
  "rats": {
   "eat": {
-   "_說明": "老鼠啃互動介面（EVENT_RATS.md 第 5 節；主理人 12-31 定的上限）。normal_cover／blocked_cover＝一般的站／被卡住的站在嚴重程度 1、2、3 時，框被挖掉的比例上限；entry_cover_max＝鼠患入口卡的選項（預覽）；bite_size_px＝每一口的大小；rat_speed_px＝老鼠沿框邊爬的速度（px/秒）；bite_ms＝咬一口的動作時間；flee_back_s＝被卡住的站，老鼠被點跑之後幾秒回來；peek_every_s／run_every_s＝一對一面板邊緣探頭、跑過花片橫條的間隔",
+   "_說明": "老鼠啃互動介面（EVENT_RATS.md 第 5 節；主理人 12-31 第二版：最嚴重的等級仔細看也要看得出每個選項和對話文字）。字不被挖，挖完洞再畫上去並加 1px 描邊（text_outline＝A／B 框的描邊色）；text_band_cover_max＝每一行文字的外框（字的上下各多 2px）被挖掉的比例上限。normal_cover／blocked_cover＝一般的站／被卡住的站在嚴重程度 1、2、3 時，框被挖掉的比例上限；entry_cover_max＝鼠患入口卡的選項（預覽）；bite_size_px＝每一口的大小；rat_speed_px＝老鼠沿框邊爬的速度（px/秒）；bite_ms＝咬一口的動作時間；flee_back_s＝被卡住的站，老鼠被點跑之後幾秒回來；peek_every_s／run_every_s＝一對一面板邊緣探頭、跑過花片橫條的間隔",
    "bite_interval_ms": 500,
-   "normal_cover": [0.08, 0.16, 0.25],
-   "blocked_cover": [0.35, 0.7, 0.7],
+   "normal_cover": [0.06, 0.12, 0.18],
+   "blocked_cover": [0.2, 0.3, 0.4],
    "entry_cover_max": 0.12,
+   "text_band_cover_max": 0.3,
+   "text_outline": { "A": "#fff7e4", "B": "#120e18" },
    "bite_size_px": [12, 40],
    "shapes": ["crescent", "blob", "edge", "chain"],
    "regrow_step_ms": 60,
