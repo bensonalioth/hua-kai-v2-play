@@ -46,7 +46,7 @@
  },
  "day": {
   "pieces": 4,
-  "events": 2,
+  "events": 1,
   "force_after_duels": 0
  },
  "boss_reveal": {
@@ -130,5 +130,11 @@
   "back_ms": 230,
   "side_dim": "#211d3290",
   "bg": "#211e2c"
+ },
+ "inn": {
+  "_說明": "渡口頁（INN_PAGE.md）的版面：card_w 押花卡寬（邏輯像素，高＝寬×1.25）；card_px 押花卡畫布解析度（寬）；flower_cell 押花卡上每格花片的大小上限（畫布單位）",
+  "card_w": 216,
+  "card_px": 1080,
+  "flower_cell": 126
  }
 }

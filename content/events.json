@@ -1,6 +1,7 @@
 {
   "_說明": "事件只做流程，內容全部是佔位（主理人之後補）。入口卡那一句與兩個選項，暫用 assets/dev/ui_interference 預覽圖上的字。",
   "rats": {
+    "name": "鼠患",
     "room": "R7", "built": true, "interference": "rats",
     "host": { "name": "黑老大", "icon": "boss" },
     "intro": [
@@ -19,6 +20,7 @@
     "done": { "who": "assume_breach", "text": "（佔位）事件完成，地下街恢復原樣。" }
   },
   "mushroom": {
+    "name": "蘑菇",
     "room": "R8", "built": true, "interference": "mushroom",
     "host": { "name": "偏誤團", "icon": "axe_suspect" },
     "intro": [
@@ -35,6 +37,6 @@
     ],
     "done": { "who": "axe_suspect", "text": "（佔位）事件完成，暗巷恢復原樣。" }
   },
-  "wave": { "room": "R1", "built": false },
-  "altar": { "room": "R4", "built": false }
+  "wave": { "name": "浪潮", "room": "R1", "built": false },
+  "altar": { "name": "祭壇", "room": "R4", "built": false }
 }
