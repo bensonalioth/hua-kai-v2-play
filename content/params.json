@@ -16,14 +16,7 @@
  },
  "flip_s": 0.3,
  "shimmer": {
-  "firstDelay": [
-   2.5,
-   4
-  ],
-  "gap": [
-   8,
-   14
-  ],
+  "_說明": "流光描邊（DECISIONS 01-01 房間的兩個階段）：介紹階段描正在說話的角色、可點階段每位可點的角色一起描。lap＝亮光繞一圈的秒數、fade＝換人或進可點階段時淡入的秒數、tailRatio＝亮光長度占周長的比例",
   "lap": 2,
   "fade": 0.35,
   "tailRatio": 0.22
@@ -140,7 +133,7 @@
  "event_cards": {
   "_說明": "事件版房間卡（DECISIONS 12-31）：事件找上門到完成之間，受影響的房間換成這裡的卡（圖在 g/cards/ev/）。levels＝依嚴重程度 1→3；entry＝主持房間在事件型態時用；card＝固定一張。沒列的房間維持主房間卡。hide_florist＝這些卡上不另外畫花店老闆、也不能點她",
   "rats": {
-   "R7": { "entry": "R7_rats_entry" },
+   "R7": { "entry": "R7_rats_entry", "card": "R7_rats_boss" },
    "R0": { "card": "R0_rats" }
   },
   "mushroom": {
@@ -156,6 +149,18 @@
   },
   "hide_florist": ["R0_rats", "R0_wave"],
   "fade_s": 0.5
+ },
+ "day_end": {
+  "_說明": "一天結束畫面（主理人 01-01）：字依第幾天換（strings.json 的 day_passed_N）；images 依天數放背景圖（360×640，路徑從 public/ 算起，例 \"1\": \"g/day_end/day1.png\"），還沒給圖的天數就是深色底",
+  "images": {}
+ },
+ "event_onset": {
+  "_說明": "事件開場動畫（主理人 01-01）：事件找上門 → 播 video（可滑掉）→ 入口卡；一輪只播一次、減少動態時不播。沒列的事件直接進入口卡。影片由 tools/prep_assets.py 從美術的 GIF 轉出（CLAUDE.md：不直接放 GIF）。E1 鼠患的 18 格是舊格式，不接",
+  "mushroom": { "video": "g/onset/E2_mushroom.mp4" }
+ },
+ "hidden_rooms": {
+  "_說明": "隱藏角色（DECISIONS 01-01）：after 這個事件找上門之後，這間房永久換成 card（g/cards/ev/）、遮罩改用 masks（masks.json 的 rooms），並開放裡面的角色（例：鼠患後地下街加入黑老大）。事件的入口卡期間照 event_cards",
+  "R7": { "after": "rats", "card": "R7_rats_boss", "masks": "R7_rats" }
  },
  "rats": {"eat": {
    "_說明": "老鼠啃互動介面（EVENT_RATS.md 5.2；主理人 12-31 第三版「老鼠吃紙條」）。只有紙會被啃（對話框、選項條），字跟著紙被吃掉；角色、插圖、圖示不啃。每一口都由看得到的老鼠咬出來：沿紙邊爬過去、咬 bite_ms、洞才出現。normal_cover／blocked_cover＝一般的站／被卡住的站在嚴重程度 1、2、3 時，紙被吃掉的比例上限；entry_cover_max＝鼠患入口卡的選項；rats_per_level、bite_interval_ms＝各等級同時有幾隻老鼠、每隻咬一口的間隔；bite_size_px＝一口的大小（最小 12px）；shapes＝月牙咬痕 crescent、邊緣鋸齒 edge；line_eaten_max＝每行字被吃掉的寬度上限；column_eaten_max＝一行字的每一欄最多被吃掉這一行高度的多少（每個字都留下一部分）；bite_max_line_px＝一口最多吃掉一行字裡多寬（約一個字寬）；min_fragment_px＝咬完清掉比這小的碎紙；regrow_bite_ms＝處理完之後每隔多久長回一口；crumbs＝每一口掉幾粒紙屑；flee_back_s＝被卡住的站，老鼠被點跑之後幾秒回來；peek_every_s／run_every_s＝一對一面板邊緣探頭、跑過花片橫條的間隔",

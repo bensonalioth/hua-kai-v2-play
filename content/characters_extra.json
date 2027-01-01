@@ -1,0 +1,79 @@
+{
+ "_說明": "還沒寫進 docs/CHARACTER_SCRIPTS.md 的角色（tools/build_content.mjs 不產生這份；遊戲載入時併進 characters.json，同 id 以 characters.json 為準）。台詞全是 Claude Code 放的佔位（草稿），主理人之後補",
+ "boss": {
+  "id": "boss",
+  "name": "黑老大",
+  "room": "R7",
+  "hidden": true,
+  "no": null,
+  "interaction": "（佔位）黑老大的互動",
+  "pre": [
+   {
+    "text": "（佔位）黑老大的互動前台詞。"
+   },
+   {
+    "text": "（佔位）旅行者，你終於來了。"
+   }
+  ],
+  "post": [
+   {
+    "text": "（佔位）黑老大的互動後台詞。"
+   }
+  ],
+  "open": "（佔位）黑老大的開放式問題？",
+  "blessing": "（佔位）黑老大交付花片時說的話。",
+  "revisit": "（佔位）黑老大重新造訪時說的話。",
+  "heard": "（佔位）收到。",
+  "hook": "（佔位）"
+ },
+ "notice_wall": {
+  "id": "notice_wall",
+  "name": "碼頭的告示牆",
+  "room": "R5",
+  "no": null,
+  "interaction": "（佔位）碼頭的告示牆的互動",
+  "pre": [
+   {
+    "text": "（佔位）碼頭的告示牆的互動前台詞。"
+   },
+   {
+    "text": "（佔位）旅行者，你好。"
+   }
+  ],
+  "post": [
+   {
+    "text": "（佔位）碼頭的告示牆的互動後台詞。"
+   }
+  ],
+  "open": "（佔位）碼頭的告示牆的開放式問題？",
+  "blessing": "（佔位）碼頭的告示牆交付花片時說的話。",
+  "revisit": "（佔位）碼頭的告示牆重新造訪時說的話。",
+  "heard": "（佔位）收到。",
+  "hook": "（佔位）"
+ },
+ "prophecy_collector": {
+  "id": "prophecy_collector",
+  "name": "預言收藏家",
+  "room": "R5",
+  "no": null,
+  "interaction": "（佔位）預言收藏家的互動",
+  "pre": [
+   {
+    "text": "（佔位）預言收藏家的互動前台詞。"
+   },
+   {
+    "text": "（佔位）旅行者，你好。"
+   }
+  ],
+  "post": [
+   {
+    "text": "（佔位）預言收藏家的互動後台詞。"
+   }
+  ],
+  "open": "（佔位）預言收藏家的開放式問題？",
+  "blessing": "（佔位）預言收藏家交付花片時說的話。",
+  "revisit": "（佔位）預言收藏家重新造訪時說的話。",
+  "heard": "（佔位）收到。",
+  "hook": "（佔位）"
+ }
+}
